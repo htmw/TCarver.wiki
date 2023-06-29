@@ -1,9 +1,9 @@
-SymCheck - Pace University Capstone Project
+# SymCheck - Pace University Capstone Project
 
 ![SymCheck](C:\Users\twcar\OneDrive\Pictures\SymbolIcon.png)
 ***
 
-Project Description
+# Project Description
 
 ***
 
@@ -12,7 +12,7 @@ Our team's project for CS 691 and CS 692 at Pace University is a web application
 Currently, the SymCheck application is able to accurately identify chickenpox (varicella) and Pink eye (conjunctivitis).
 
 ***
-Curator
+# Curator
 
 
 ***
@@ -24,13 +24,13 @@ Troy Carver
 
 ***
 
-Project Design
+# Project Design
 
 ***
 
 The frontend of SymCheck is implemented using HTML, CSS, and Javascript. Users should thus be able to view and interact with SymCheck within all supported browsers. The backend of the SymCheck is implemented using Python, with Django as its web framework. And the machine learning algorithm developed for image-based classification has been implemented using the Keras library with TensorFlow as its backend engine.
 
 ***
-CS691, Summer 1 2023: Deliverables
+# CS691, Summer 1 2023: Deliverables
 
 ***
