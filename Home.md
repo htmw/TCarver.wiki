@@ -7,7 +7,7 @@
 
 ***
 
-I hate going to the doctor like any other free citizen.  The annoying paperwork, the long wait room visit/nap, the ackward doctor beside manner, the laundry list of questions, to finish off with an educated guess on what might be wrong.  For serious illnesses many individuals understand this process is vital.  However, for the minor ailments an slight assurance of our own assumptions could save us time and hospitals money on the best course of action.   
+I hate going to the doctor like any other free citizen.  The annoying paperwork, the long wait room visit/nap, the ackward doctor beside manner, the laundry list of questions, to finish off with an educated guess on what might be wrong.  For serious illnesses many individuals understand this process is vital.  However, for the minor ailments, a slight assurance of our own assumptions could save us time and hospitals money on the best course of action.   
 
 Thus was born this self-diagnosing, symptom-checking application that allows users to upload a picture of their illness area and receive a diagnosis based on an original Machine Learning algorithm in order to receive a probability estimation of how likely it is that he or she has the assumed ailment, and thus whether or not he or she should go to a healthcare facility, or can simply treat the ailment with home remedies.
 
