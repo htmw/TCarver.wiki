@@ -41,3 +41,56 @@ The frontend of SymCheck is implemented using HTML, CSS, and Javascript. Users s
 # CS691, Summer 1 2023: Deliverables
 
 ***
+
+### Sprint 1 | H3 header
+1a) Watch Deliverable 1   Presentation Video | Link to your pre-recorded YouTube video. The videos should not   be more then 20 min.
+Download Deliverable 1   Presentation Video | Link to your pre-recorded video on GitHub. The videos should   not be more then 20 min.
+1b) Deliverable 1   Presentation Slide as PowerPoint | Link to your PPT slides on GitHub.
+Deliverable 1 Presentation   Slide as PDF | Link to your PDF slides on GitHub.
+4c) MVP Demo | Should be available on both YouTube and GitHub. The videos   should not be more then 20 min.
+
+***
+## Sprint Burndown Charts and Completed   Tasks | H2 header
+
+***
+Sprint 1 Burndown Chart and   Completed Tasks | Link to your burndown chart for this sprint 1 and the   task/stories completed. Not two sprint, not three sprint, just for this   sprint only.
+
+***
+## Team working agreement | H2 header consisting of a working agreement for the whole team   to agree on. For example, when and where to meet? What do you do if you don't   commit to your work? When should we finish the work by? Don't send everything   everything to one person an hour before the deadline and expect the one   person to make all the corrections. Do you expect your team member to remind   you to complete. your work?
+
+***
+Team working agreement as Word   Document | Link to your Team Agreement in Word Format on Github
+Team working agreement as PDF | Link to your Team Agreement in Pdf Format on Github
+
+***
+## Architecture Diagram | H2 header consisting of Articture Diagram which this team is   going to use or refer them in their Project.
+
+***
+Conceptual Diagram | Link to your Conceptual Architecture Diagram.
+Sequence Diagram | Link to your Sequence Diagram.
+Class Diagram (UML Diagram) | Link to your Class Diagram on GitHub.
+Use Case Diagram | Link to your Use Case Diagram on GitHub.
+
+***
+# Additional Project Artifacts | H1 header
+## Product Personas (at least 3) | H2 header
+Persona 1 | Link to your 1st Persona.
+Persona 2 | Link to your 2nd Persona.
+Persona 3 | Link to your 3rd Persona.
+
+***
+
+## User Stories | H2 header
+View User Stories Spreadsheet as   PDF | Link to your user story as PDF format.
+View User Stories Spreadsheet as   Excel Workbook | Link to your user story as Excel format.
+
+***
+
+## Accecptance Crieria | H2 header
+View Accecptance Crieria   Spreadsheet as PDF | Link to your accecptance crieria as PDF format.
+View Accecptance Crieria   Spreadsheet as Excel Workbook | Link to your accecptance crieria as Excel format.
+
+***
+## Application Test Cases| H2 header
+View Test Cases Spreadsheet as PDF | Link to your test cases as PDF format.
+View Test Cases Spreadsheet as   Excel Workbook | Link to your test cases as Excel format.
