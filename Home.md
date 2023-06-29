@@ -34,7 +34,7 @@ Currently, the SymCheck application is able to accurately identify chickenpox (v
 
 <img width="268" alt="frontend" src="https://github.com/htmw/TCarver/assets/98775436/230da2d6-82ec-4732-8e8b-d0abd9e070a0">
 
-![VS 2022](https://github.com/htmw/TCarver/assets/98775436/e9a5410e-f37e-45d5-a31a-7321b023023c)
+![VS 2022](https://github.com/htmw/TCarver/assets/98775436/d115576d-c3cc-49d0-8edb-b1dab4b8a929)
 
 ***
 
