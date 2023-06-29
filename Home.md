@@ -1,1 +1,1 @@
-SymCheck - Pace University Capstone Project
+SymCheck ![SymCheck](C:\Users\twcar\OneDrive\Pictures)- Pace University Capstone Project
