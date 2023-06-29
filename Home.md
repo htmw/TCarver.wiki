@@ -1,6 +1,4 @@
-# SymCheck - Pace University Capstone Project
-
-![SymbolIcon2](https://github.com/htmw/TCarver/assets/98775436/fccdbee3-a048-49c1-9ee0-e5f03fd23c9b)
+# SymCheck ![SymbolIcon2](https://github.com/htmw/TCarver/assets/98775436/ef2947ad-326a-423c-a186-725e1329444f)- Pace University Capstone Project
 
 ***
 
