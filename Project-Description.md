@@ -1,0 +1,3 @@
+My project for Pace University is a web application called "SymCheck". This is a self-diagnosing, symptom-checking application that allows users to upload a picture of their illness area and receive a diagnosis based on an original Machine Learning algorithm. A user/patient who thinks he or she has chickenpox would be able to upload an image of the affected area and submit it to my application in order to receive a probability estimation of how likely it is that he or she has chickenpox, and thus whether or not he or she should go to a healthcare facility, or can simply treat the ailment with home remedies.
+
+Currently, I am working on getting the SymCheck application to be able to accurately identify chickenpox (varicella) and Pink eye (conjunctivitis).
