@@ -34,6 +34,8 @@ Currently, the SymCheck application is able to accurately identify chickenpox (v
 
 <img width="268" alt="frontend" src="https://github.com/htmw/TCarver/assets/98775436/230da2d6-82ec-4732-8e8b-d0abd9e070a0">
 
+![VS 2022](https://github.com/htmw/TCarver/assets/98775436/e9a5410e-f37e-45d5-a31a-7321b023023c)
+
 ***
 
 The frontend of SymCheck is implemented using HTML, CSS, and Javascript. Users should thus be able to view and interact with SymCheck within all supported browsers. The backend of the SymCheck is implemented using Python, with Django as its web framework within the Visual Studio Community Evironment. And the machine learning algorithm developed for image-based classification has been implemented using the Keras library with TensorFlow as its backend engine.
