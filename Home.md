@@ -42,6 +42,34 @@ The frontend of SymCheck is implemented using HTML, CSS, and Javascript. Users s
 
 ***
 
+# Final Artifacts | H1 header
+
+***
+
+## Final MVP Demo | H2 header
+* Watch MVP Demo Video | Link to your YouTube video.
+* Download MVP Demo Video | Link to your video on GitHub.
+
+***
+## Application Manuals | H2 header
+
+***
+### Installation Manual | H3 header
+* View Installation Manual   as PDF | Link to your Technical Paper as PDF format on Github.
+* Downlaod Installation   Manual as Word Document | Link to your Technical Paper as Word format on Github.
+
+***
+### API Documentation | H3 header
+* View API Documentation as   PDF | Link to your Technical Paper as PDF format on Github.
+* Download API Documentation   as Word Document | Link to your Technical Paper as Word format on Github.
+
+***
+### Technical Paper | H3 header
+* View Technical Paper as   PDF | Link to your Technical Paper as PDF format on Github.
+* Download Technical Paper   as Word Document | Link to your Technical Paper as Word format on Github.
+
+***
+
 ### Sprint 1 | H3 header
 * 1a) Watch Deliverable 1   Presentation Video | Link to your pre-recorded YouTube video. The videos should not   be more then 20 min.
 * Download Deliverable 1   Presentation Video | Link to your pre-recorded video on GitHub. The videos should   not be more then 20 min.
