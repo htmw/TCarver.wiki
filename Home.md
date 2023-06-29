@@ -1,6 +1,5 @@
 SymCheck - Pace University Capstone Project
-
-![](C:\Users\twcar\OneDrive\Pictures\SymbolIcon.png)
+![SymCheck](C:\Users\twcar\OneDrive\Pictures\SymbolIcon.png)
 
 ***
 
