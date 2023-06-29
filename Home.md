@@ -74,23 +74,23 @@ Sprint 1 Burndown Chart and   Completed Tasks | Link to your burndown chart for 
 ***
 # Additional Project Artifacts | H1 header
 ## Product Personas (at least 3) | H2 header
-Persona 1 | Link to your 1st Persona.
-Persona 2 | Link to your 2nd Persona.
-Persona 3 | Link to your 3rd Persona.
+* Persona 1 | Link to your 1st Persona.
+* Persona 2 | Link to your 2nd Persona.
+* Persona 3 | Link to your 3rd Persona.
 
 ***
 
 ## User Stories | H2 header
-View User Stories Spreadsheet as   PDF | Link to your user story as PDF format.
-View User Stories Spreadsheet as   Excel Workbook | Link to your user story as Excel format.
+* View User Stories Spreadsheet as   PDF | Link to your user story as PDF format.
+* View User Stories Spreadsheet as   Excel Workbook | Link to your user story as Excel format.
 
 ***
 
 ## Accecptance Crieria | H2 header
-View Accecptance Crieria   Spreadsheet as PDF | Link to your accecptance crieria as PDF format.
-View Accecptance Crieria   Spreadsheet as Excel Workbook | Link to your accecptance crieria as Excel format.
+* View Accecptance Crieria   Spreadsheet as PDF | Link to your accecptance crieria as PDF format.
+* View Accecptance Crieria   Spreadsheet as Excel Workbook | Link to your accecptance crieria as Excel format.
 
 ***
 ## Application Test Cases| H2 header
-View Test Cases Spreadsheet as PDF | Link to your test cases as PDF format.
-View Test Cases Spreadsheet as   Excel Workbook | Link to your test cases as Excel format.
+* View Test Cases Spreadsheet as PDF | Link to your test cases as PDF format.
+* View Test Cases Spreadsheet as   Excel Workbook | Link to your test cases as Excel format.
