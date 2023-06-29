@@ -1,6 +1,5 @@
 # SymCheck - Pace University Capstone Project
 
-![SymCheck](C:\Users\twcar\OneDrive\Pictures\SymbolIcon.png)
 ***
 
 # Project Description
@@ -17,9 +16,8 @@ Currently, the SymCheck application is able to accurately identify chickenpox (v
 
 ***
 
-![Dexter]("C:\Users\twcar\OneDrive\Pictures\Profile pic - Copy.jpg")
-
 Troy Carver
+
 (tc92718n@pace.edu)
 
 ***
