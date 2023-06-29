@@ -1,5 +1,6 @@
 # SymCheck - Pace University Capstone Project
 
+![SymbolIcon](https://github.com/htmw/TCarver/assets/98775436/e05c602b-2822-4d41-9cf2-b3dad646be50)
 ***
 
 # Project Description
@@ -13,10 +14,11 @@ Currently, the SymCheck application is able to accurately identify chickenpox (v
 ***
 # Curator
 
-
 ***
 
-Troy Carver 
+Troy Carver
+![Profile pic - Copy](https://github.com/htmw/TCarver/assets/98775436/61f6ca2a-1c52-4440-be02-a940c89fd7f5)
+
 (tc92718n@pace.edu)
 
 ***
@@ -25,9 +27,14 @@ Troy Carver
 
 ***
 
-The frontend of SymCheck is implemented using HTML, CSS, and Javascript. Users should thus be able to view and interact with SymCheck within all supported browsers. The backend of the SymCheck is implemented using Python, with Django as its web framework. And the machine learning algorithm developed for image-based classification has been implemented using the Keras library with TensorFlow as its backend engine.
+# Languages & Tools
 
 ***
+
+The frontend of SymCheck is implemented using HTML, CSS, and Javascript. Users should thus be able to view and interact with SymCheck within all supported browsers. The backend of the SymCheck is implemented using Python, with Django as its web framework within the Visual Studio Community Evironment. And the machine learning algorithm developed for image-based classification has been implemented using the Keras library with TensorFlow as its backend engine.
+
+***
+
 # CS691, Summer 1 2023: Deliverables
 
 ***
