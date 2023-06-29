@@ -1,6 +1,6 @@
 # SymCheck - Pace University Capstone Project
 
-![SymbolIcon2](https://github.com/htmw/TCarver/assets/98775436/979b807e-a71c-451f-a856-bcc723336123)
+![SymbolIcon2](https://github.com/htmw/TCarver/assets/98775436/fccdbee3-a048-49c1-9ee0-e5f03fd23c9b)
 
 ***
 
