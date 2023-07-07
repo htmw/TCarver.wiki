@@ -106,9 +106,9 @@ Sprint 1 Burndown Chart and   Completed Tasks | Link to your burndown chart for 
 ***
 # Additional Project Artifacts
 ## Product Personas
-* [Persona 1.pptx](https://github.com/htmw/TCarver/files/11985210/Persona.1.pptx)
-* [Persona 2.pptx](https://github.com/htmw/TCarver/files/11985212/Persona.2.pptx)
-* [Persona 3.pptx](https://github.com/htmw/TCarver/files/11985214/Persona.3.pptx)
+* [Persona 1](https://github.com/htmw/TCarver/files/11985210/Persona.1.pptx)
+* [Persona 2](https://github.com/htmw/TCarver/files/11985212/Persona.2.pptx)
+* [Persona 3](https://github.com/htmw/TCarver/files/11985214/Persona.3.pptx)
 
 
 ***
