@@ -59,8 +59,8 @@ The frontend of SymCheck is implemented using HTML, CSS, and Javascript. Users s
 
 ***
 ### Installation Manual | H3 header
-* View Installation Manual   as PDF | Link to your Technical Paper as PDF format on Github.
-* Downlaod Installation   Manual as Word Document | Link to your Technical Paper as Word format on Github.
+* View Installation Manual   as PDF
+* Downlaod Installation   Manual as Word Document
 
 ***
 ### API Documentation | H3 header
@@ -70,9 +70,10 @@ The frontend of SymCheck is implemented using HTML, CSS, and Javascript. Users s
 ***
 ### Technical Paper | H3 header
 * View Technical Paper as   PDF | Link to your Technical Paper as PDF format on Github.
-* Download Technical Paper   as Word Document | Link to your Technical Paper as Word format on Github.
-
+* Download Technical Paper   as Word Document [Check My Symptom Tech paper.docx](https://github.com/htmw/TCarver/files/11984199/Check.My.Symptom.Tech.paper.docx)
 ***
+
+
 
 ### Sprint 1 | H3 header
 * 1a) Watch Deliverable 1   Presentation Video | Link to your pre-recorded YouTube video. The videos should not   be more then 20 min.
