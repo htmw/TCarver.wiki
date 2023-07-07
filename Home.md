@@ -39,7 +39,7 @@ Currently, the CheckMySym application is able to accurately identify chickenpox 
 
 ***
 
-The frontend of SymCheck is implemented using HTML, CSS, and Javascript. Users should thus be able to view and interact with SymCheck within all supported browsers. The backend of the SymCheck is implemented using Python, with Django as its web framework within the Visual Studio Community Evironment. And the machine learning algorithm developed for image-based classification has been implemented using the Keras library with TensorFlow as its backend engine.
+The frontend of CheckMySym is implemented using HTML, CSS, and Javascript. Users should thus be able to view and interact with CheckMySym within all supported browsers. The backend of the CheckMySym is implemented using Python, with Django as its web framework within the Visual Studio Community Environment. And the machine learning algorithm developed for image-based classification has been implemented using the Keras library with TensorFlow as its backend engine.
 
 ***
 
@@ -76,8 +76,8 @@ The frontend of SymCheck is implemented using HTML, CSS, and Javascript. Users s
 ***
 
 ### Sprint 1 | H3 header
-* 1a) Watch Deliverable 1   Presentation Video | Link to your pre-recorded YouTube video. The videos should not   be more then 20 min.
-* Download Deliverable 1   Presentation Video | Link to your pre-recorded video on GitHub. The videos should   not be more then 20 min.
+* 1a) Watch Deliverable 1   Presentation Video 
+* Download Deliverable 1   Presentation Video
 * 1b) Deliverable 1:[Check My Symptom Sprint 1 presentation.pptx](https://github.com/htmw/TCarver/files/11984214/Check.My.Symptom.Sprint.1.presentation.pptx)
 * Deliverable 1 Presentation   Slide as PDF | Link to your PDF 
 
