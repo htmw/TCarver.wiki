@@ -1,7 +1,9 @@
-# ![CheckmySym](https://github.com/htmw/TCarver/assets/98775436/4cfb175b-79ce-49aa-ac78-1ac6ed581272) - Pace University Capstone Project
+#  ![CheckmySym](https://github.com/htmw/TCarver/assets/98775436/184a92f5-1665-4e83-a3cb-23162abb5dc8)
+- Pace University Capstone Project
 
 
 ***
+
 
 
 
