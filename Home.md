@@ -58,28 +58,29 @@ The frontend of SymCheck is implemented using HTML, CSS, and Javascript. Users s
 ## Application Manuals | H2 header
 
 ***
-### Installation Manual | H3 header
+### Installation Manual
 * View Installation Manual   as PDF
 * Downlaod Installation   Manual as Word Document
 
 ***
-### API Documentation | H3 header
+### API Documentation
 * View API Documentation as   PDF | Link to your Technical Paper as PDF format on Github.
 * Download API Documentation   as Word Document | Link to your Technical Paper as Word format on Github.
 
 ***
-### Technical Paper | H3 header
-* View Technical Paper as   PDF | Link to your Technical Paper as PDF format on Github.
-* Download Technical Paper   as Word Document [Check My Symptom Tech paper.docx](https://github.com/htmw/TCarver/files/11984199/Check.My.Symptom.Tech.paper.docx)
+### Technical Paper
+* View Technical Paper as   PDF
+* [Check My Symptom Tech paper.docx](https://github.com/htmw/TCarver/files/11984199/Check.My.Symptom.Tech.paper.docx)
+
 ***
-
-
 
 ### Sprint 1 | H3 header
 * 1a) Watch Deliverable 1   Presentation Video | Link to your pre-recorded YouTube video. The videos should not   be more then 20 min.
 * Download Deliverable 1   Presentation Video | Link to your pre-recorded video on GitHub. The videos should   not be more then 20 min.
-* 1b) Deliverable 1   Presentation Slide as PowerPoint | Link to your PPT slides on GitHub.
-* Deliverable 1 Presentation   Slide as PDF | Link to your PDF slides on GitHub.
+* 1b) Deliverable 1:[Check My Symptom Sprint 1 presentation.pptx](https://github.com/htmw/TCarver/files/11984214/Check.My.Symptom.Sprint.1.presentation.pptx)
+* Deliverable 1 Presentation   Slide as PDF | Link to your PDF 
+
+slides on GitHub.
 * 4c) MVP Demo | Should be available on both YouTube and GitHub. The videos   should not be more then 20 min.
 
 ***
