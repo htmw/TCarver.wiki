@@ -47,36 +47,33 @@ The frontend of CheckMySym is implemented using HTML, CSS, and Javascript. Users
 
 ***
 
-# Final Artifacts | H1 header
+# Final Artifacts
 
 ***
 
-## Final MVP Demo | H2 header
+## Final MVP Demo
 * Watch MVP Demo Video | Link to your YouTube video.
 * Download MVP Demo Video | Link to your video on GitHub.
 
 ***
-## Application Manuals | H2 header
+## Application Manuals
 
 ***
 ### Installation Manual
-* View Installation Manual   as PDF
-* Downlaod Installation   Manual as Word Document
+* View Installation Manual as PDF / Download Installation Manual as Word Document
 
 ***
 ### API Documentation
-* View API Documentation as   PDF | Link to your Technical Paper as PDF format on Github.
-* Download API Documentation   as Word Document | Link to your Technical Paper as Word format on Github.
+* [API Documentation as PDF.pdf](https://github.com/htmw/TCarver/files/11984692/API.Documentation.as.PDF.pdf) / [API Documentation as Word.docx](https://github.com/htmw/TCarver/files/11984694/API.Documentation.as.Word.docx)
 
 ***
 ### Technical Paper
-* View Technical Paper as   PDF
-* [Check My Symptom Tech paper.docx](https://github.com/htmw/TCarver/files/11984199/Check.My.Symptom.Tech.paper.docx)
+* Technical Paper as PDF /[Check My Symptom Tech paper.docx](https://github.com/htmw/TCarver/files/11984199/Check.My.Symptom.Tech.paper.docx)
 
 ***
 
-### Sprint 1 | H3 header
-* 1a) Watch Deliverable 1   Presentation Video 
+### Sprint 1
+* 1a) Watch Deliverable 1 Presentation Video 
 * Download Deliverable 1   Presentation Video
 * 1b) Deliverable 1:[Check My Symptom Sprint 1 presentation.pptx](https://github.com/htmw/TCarver/files/11984214/Check.My.Symptom.Sprint.1.presentation.pptx)
 * Deliverable 1 Presentation   Slide as PDF | Link to your PDF 
