@@ -104,11 +104,12 @@ Sprint 1 Burndown Chart and   Completed Tasks | Link to your burndown chart for 
 * Use Case Diagram | Link to your Use Case Diagram on GitHub.
 
 ***
-# Additional Project Artifacts | H1 header
-## Product Personas (at least 3) | H2 header
-* Persona 1 | Link to your 1st Persona.
-* Persona 2 | Link to your 2nd Persona.
-* Persona 3 | Link to your 3rd Persona.
+# Additional Project Artifacts
+## Product Personas
+* [Persona 1.pptx](https://github.com/htmw/TCarver/files/11985210/Persona.1.pptx)
+* [Persona 2.pptx](https://github.com/htmw/TCarver/files/11985212/Persona.2.pptx)
+* [Persona 3.pptx](https://github.com/htmw/TCarver/files/11985214/Persona.3.pptx)
+
 
 ***
 
