@@ -60,11 +60,11 @@ The frontend of CheckMySym is implemented using HTML, CSS, and Javascript. Users
 
 ***
 ### Installation Manual
-* View Installation Manual as PDF / Download Installation Manual as Word Document
+*[PDF installation manual ](https://github.com/htmw/TCarver/files/11992328/Installation.Manual.pdf) / [Word Doc](https://github.com/htmw/TCarver/files/11992329/Installation.Manual.docx)
 
 ***
 ### API Documentation
-* [API Documentation as PDF.pdf](https://github.com/htmw/TCarver/files/11984692/API.Documentation.as.PDF.pdf) / [API Documentation as Word.docx](https://github.com/htmw/TCarver/files/11984694/API.Documentation.as.Word.docx)
+* [PDF API Doc](https://github.com/htmw/TCarver/files/11984692/API.Documentation.as.PDF.pdf) / [Word API Doc](https://github.com/htmw/TCarver/files/11984694/API.Documentation.as.Word.docx)
 
 ***
 ### Technical Paper
