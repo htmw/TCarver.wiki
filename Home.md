@@ -85,7 +85,7 @@ User Guide / [Word Doc User Guide](https://github.com/htmw/TCarver/files/1199233
 * 4c) MVP Demo | Should be available on both YouTube and GitHub. The videos   should not be more then 20 min.
 
 ***
-## Sprint Burndown Charts and Completed   Tasks | H2 header
+## Sprint Burndown Charts and Completed Tasks
 
 ***
 Sprint 1 Burndown Chart and   Completed Tasks | Link to your burndown chart for this sprint 1 and the   task/stories completed. Not two sprint, not three sprint, just for this   sprint only.
@@ -100,7 +100,7 @@ Sprint 1 Burndown Chart and   Completed Tasks | Link to your burndown chart for 
 
 ***
 
-## Architecture Diagram | H2 header consisting of Architecture Diagram which this team is   going to use or refer them in their Project.
+## Architecture Diagram
 
 ***
 
@@ -119,15 +119,13 @@ Sprint 1 Burndown Chart and   Completed Tasks | Link to your burndown chart for 
 
 ***
 
-## User Stories | H2 header
-* View User Stories Spreadsheet as   PDF | Link to your user story as PDF format.
-* View User Stories Spreadsheet as   Excel Workbook | Link to your user story as Excel format.
+## User Stories
+* PDF User Stories | Excel Doc User Stories
 
 ***
 
-## Accecptance Crieria | H2 header
-* View Accecptance Crieria   Spreadsheet as PDF | Link to your accecptance crieria as PDF format.
-* View Accecptance Crieria   Spreadsheet as Excel Workbook | Link to your accecptance crieria as Excel format.
+## Accecptance Crieria
+* PDF Accecptance Crieria / Excel Doc Accecptance Crieria
 
 ***
 ## Application Test Cases| H2 header
