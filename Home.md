@@ -74,17 +74,14 @@ User Guide / [Word Doc User Guide](https://github.com/htmw/TCarver/files/1199233
 
 ***
 ### Technical Paper
-* Technical Paper as PDF /[Check My Symptom Tech paper.docx](https://github.com/htmw/TCarver/files/11984199/Check.My.Symptom.Tech.paper.docx)
+* Technical Paper as PDF / Check My Symptom Tech paper Word
 
 ***
 
 ### Sprint 1
-* 1a) Watch Deliverable 1 Presentation Video 
-* Download Deliverable 1   Presentation Video
+* 1a) Watch Deliverable 1 Presentation Video / Download Deliverable 1 Presentation Video
 * 1b) Deliverable 1:[Check My Symptom Sprint 1 presentation.pptx](https://github.com/htmw/TCarver/files/11984214/Check.My.Symptom.Sprint.1.presentation.pptx)
-* Deliverable 1 Presentation   Slide as PDF | Link to your PDF 
-
-slides on GitHub.
+* Deliverable 1 Presentation Slide as PDF | Link to your PDF slides on GitHub.
 * 4c) MVP Demo | Should be available on both YouTube and GitHub. The videos   should not be more then 20 min.
 
 ***
@@ -94,28 +91,31 @@ slides on GitHub.
 Sprint 1 Burndown Chart and   Completed Tasks | Link to your burndown chart for this sprint 1 and the   task/stories completed. Not two sprint, not three sprint, just for this   sprint only.
 
 ***
-## Team working agreement | H2 header consisting of a working agreement for the whole team   to agree on. For example, when and where to meet? What do you do if you don't   commit to your work? When should we finish the work by? Don't send everything   everything to one person an hour before the deadline and expect the one   person to make all the corrections. Do you expect your team member to remind   you to complete. your work?
+
+## Team working agreement
 
 ***
-* Team working agreement as Word   Document | Link to your Team Agreement in Word Format on Github
-* Team working agreement as PDF | Link to your Team Agreement in Pdf Format on Github
+
+* [Team Working Agreement Word Doc](https://github.com/htmw/TCarver/files/12002861/Team.Working.Agreement.docx) / [Team Working Agreement PDF](https://github.com/htmw/TCarver/files/12002910/Team.Working.Agreement.pdf)
 
 ***
-## Architecture Diagram | H2 header consisting of Articture Diagram which this team is   going to use or refer them in their Project.
+
+## Architecture Diagram | H2 header consisting of Architecture Diagram which this team is   going to use or refer them in their Project.
 
 ***
+
 * Conceptual Diagram | Link to your Conceptual Architecture Diagram.
 * Sequence Diagram | Link to your Sequence Diagram.
 * Class Diagram (UML Diagram) | Link to your Class Diagram on GitHub.
 * Use Case Diagram | Link to your Use Case Diagram on GitHub.
 
 ***
+
 # Additional Project Artifacts
 ## Product Personas
 * [Persona 1](https://github.com/htmw/TCarver/files/11985210/Persona.1.pptx)
 * [Persona 2](https://github.com/htmw/TCarver/files/11985212/Persona.2.pptx)
 * [Persona 3](https://github.com/htmw/TCarver/files/11985214/Persona.3.pptx)
-
 
 ***
 
