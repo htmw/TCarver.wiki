@@ -85,7 +85,9 @@ The frontend of CheckMySym is implemented using HTML, CSS, and Javascript. Users
 
 ### Sprint 1
 
-* [Sprint 1 YouTube Presentation Video ](https://youtu.be/DLZlKLwMDkg) / Download Deliverable 1 Presentation Video
+* [Sprint 1 YouTube Presentation Video ](https://youtu.be/DLZlKLwMDkg) / [Sprint 1 Presentation Video MP4]("C:\Users\twcar\OneDrive\Documents\Zoom\2023-07-11 08.16.19 Troy Carver's Zoom Meeting\Sprint 1 Presentation video.mp4")
+
+
 * [Sprint 1 PowerPoint presentation](https://github.com/htmw/TCarver/files/12017648/Check.My.Symptom.Sprint.1.presentation.pptx) / [Sprint 1 PDF presentation](https://github.com/htmw/TCarver/files/12017705/Check.My.Symptom.Sprint.1.presentation.pdf)
 * [Sprint 1 YouTube MVP Demo](https://youtu.be/XgjqjGyfQcY) / [Sprint 1 MVP Demo MP4](https://github.com/htmw/TCarver/blob/main/Sprint%201%20MVP%20Demo.mp4)
 
