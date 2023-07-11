@@ -79,15 +79,11 @@ The frontend of CheckMySym is implemented using HTML, CSS, and Javascript. Users
 
 ### Technical Paper
 
-***
-
 * Technical Paper as PDF / Technical paper Word Doc
 
 ***
 
 ### Sprint 1
-
-***
 
 * [Sprint 1 YouTube Presentation Video ](https://youtu.be/DLZlKLwMDkg) / Download Deliverable 1 Presentation Video
 * [Sprint 1 PowerPoint presentation](https://github.com/htmw/TCarver/files/12017648/Check.My.Symptom.Sprint.1.presentation.pptx) / [Sprint 1 PDF presentation](https://github.com/htmw/TCarver/files/12017705/Check.My.Symptom.Sprint.1.presentation.pdf)
