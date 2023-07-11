@@ -14,6 +14,10 @@ Thus was born this self-diagnosing, symptom-checking application that allows use
 
 Currently, the CheckMySym application is able to accurately identify chickenpox (varicella) and Pink eye (conjunctivitis).
 
+[PDF Project Description](https://github.com/htmw/TCarver/files/12017588/Project.Description.pdf) / [Word Doc Project Description](https://github.com/htmw/TCarver/files/12017576/Project.Description.docx)
+
+
+
 ***
 # Curator
 
