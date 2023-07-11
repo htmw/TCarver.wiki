@@ -93,15 +93,11 @@ The frontend of CheckMySym is implemented using HTML, CSS, and Javascript. Users
 
 ## Team working agreement
 
-***
-
 * [Team Working Agreement Word Doc](https://github.com/htmw/TCarver/files/12002861/Team.Working.Agreement.docx) / [Team Working Agreement PDF](https://github.com/htmw/TCarver/files/12002910/Team.Working.Agreement.pdf)
 
 ***
 
 ## Architecture Diagram
-
-***
 
 * Conceptual Diagram | Link to your Conceptual Architecture Diagram.
 * Sequence Diagram | Link to your Sequence Diagram.
@@ -115,8 +111,6 @@ The frontend of CheckMySym is implemented using HTML, CSS, and Javascript. Users
 ***
 
 ## Product Personas
-
-***
 
 * [Persona 1](https://github.com/htmw/TCarver/files/11985210/Persona.1.pptx)
 * [Persona 2](https://github.com/htmw/TCarver/files/11985212/Persona.2.pptx)
