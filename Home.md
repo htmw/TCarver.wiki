@@ -69,8 +69,7 @@ The frontend of CheckMySym is implemented using HTML, CSS, and Javascript. Users
 ***
 ### User Guide
 
-* [PDF User Guide](https://github.com/htmw/TCarver/files/11992337/User.manual.pdf)
-User Guide / [Word Doc User Guide](https://github.com/htmw/TCarver/files/11992339/User.manual.docx)
+* [PDF User Guide](https://github.com/htmw/TCarver/files/11992337/User.manual.pdf) / [Word Doc User Guide](https://github.com/htmw/TCarver/files/11992339/User.manual.docx)
 
 ***
 ### API Documentation
