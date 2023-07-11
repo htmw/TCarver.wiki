@@ -86,7 +86,7 @@ User Guide / [Word Doc User Guide](https://github.com/htmw/TCarver/files/1199233
 * [Sprint 1 YouTube Presentation Video ](https://youtu.be/DLZlKLwMDkg) / Download Deliverable 1 Presentation Video
 * [Sprint 1 PowerPoint presentation](https://github.com/htmw/TCarver/files/12017648/Check.My.Symptom.Sprint.1.presentation.pptx) / [Sprint 1 PDF presentation](https://github.com/htmw/TCarver/files/12017705/Check.My.Symptom.Sprint.1.presentation.pdf)
 
-* 4c) MVP Demo | Should be available on both YouTube and GitHub. The videos   should not be more then 20 min.
+* [Sprint 1 YouTube MVP Demo](https://youtu.be/XgjqjGyfQcY) / Sprint 1 MP4 MVP Demo
 
 ***
 
