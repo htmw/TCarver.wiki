@@ -59,16 +59,18 @@ The frontend of CheckMySym is implemented using HTML, CSS, and Javascript. Users
 
 ***
 ### Installation Manual
-* [PDF installation manual ](https://github.com/htmw/TCarver/files/11992328/Installation.Manual.pdf) / [Word Doc installation manual](https://github.com/htmw/TCarver/files/11992329/Installation.Manual.docx)
+* [PDF Installation Manual](https://github.com/htmw/TCarver/files/12304309/Installation.Manual.pdf) / [Word Doc Installation Manual](https://github.com/htmw/TCarver/files/12304319/Installation.Manual.docx)
 
 ***
 ### User Guide
 
-* [PDF User Guide](https://github.com/htmw/TCarver/files/11992337/User.manual.pdf) / [Word Doc User Guide](https://github.com/htmw/TCarver/files/11992339/User.manual.docx)
+* [PDF User manual](https://github.com/htmw/TCarver/files/12304523/User.manual.pdf) / [Word Doc User Guide](https://github.com/htmw/TCarver/files/12304536/User.manual.docx)
+
 
 ***
 ### API Documentation
-* [PDF API Doc](https://github.com/htmw/TCarver/files/11984692/API.Documentation.as.PDF.pdf) / [Word API Doc](https://github.com/htmw/TCarver/files/11984694/API.Documentation.as.Word.docx)
+
+[PDF API Doc](https://github.com/htmw/TCarver/files/12304631/API.Documentation.as.Word.pdf) / [Word API Doc](https://github.com/htmw/TCarver/files/12304639/API.Documentation.as.Word.docx)
 
 ***
 
@@ -96,7 +98,9 @@ The frontend of CheckMySym is implemented using HTML, CSS, and Javascript. Users
 
 ## Architecture Diagram
 
-* Conceptual Diagram | Link to your Conceptual Architecture Diagram.
+* Conceptual Diagram 
+![Conceptual Diagram](https://github.com/htmw/TCarver/assets/98775436/b211153d-bf7e-4bb8-a403-460fe5e7d235)
+
 * Sequence Diagram | Link to your Sequence Diagram.
 * Class Diagram (UML Diagram) | Link to your Class Diagram on GitHub.
 * Use Case Diagram | Link to your Use Case Diagram on GitHub.
