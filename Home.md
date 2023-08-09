@@ -38,7 +38,7 @@ Currently, the CheckMySym application is being developed to be able to accuratel
 
 ![VS 2022](https://github.com/htmw/TCarver/assets/98775436/d115576d-c3cc-49d0-8edb-b1dab4b8a929)
 
-![Amazon_Web_Services_Logo](https://github.com/htmw/TCarver/assets/98775436/fba5dc92-279e-4d01-87a1-4cbbd96871ff)
+![Amazon_Web_Services_Logo](https://github.com/htmw/TCarver/assets/98775436/114b2ebf-75f5-4caf-8576-8f03a54fcd70)
 
 ***
 
