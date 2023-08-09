@@ -1,9 +1,11 @@
-#  ![IveSeenThat logo](https://github.com/htmw/TCarver/assets/98775436/82f5f5c1-ea42-4a46-bc3c-86e910a8f1b1)
+#  ![IveSeenThat logo](https://github.com/htmw/TCarver/assets/98775436/bc924e2c-dd6f-4316-a3ee-94109821d5e4)
 - Pace University Capstone Project
 
 
 
 ***
+
+
 
 # Project Description
 
