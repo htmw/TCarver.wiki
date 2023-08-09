@@ -11,7 +11,7 @@ I hate going to the doctor like any other free citizen.  The annoying paperwork,
 
 Thus was born this self-diagnosing, symptom-checking application that allows users to upload a picture of their illness area and receive a diagnosis based on an original Machine Learning algorithm in order to receive a probability estimation of how likely it is that he or she has the assumed ailment, and thus whether or not he or she should go to a healthcare facility, or can simply treat the ailment with home remedies.
 
-Currently, the CheckMySym application is being developed to be able to accurately identify chickenpox (varicella) and Pink eye (conjunctivitis).
+Currently, the IveSeenThat application is being developed to be able to accurately identify chickenpox (varicella) and Pink eye (conjunctivitis).
 
 [PDF Project Description](https://github.com/htmw/TCarver/files/12303992/Project.Description.pdf) / [Word Doc Project Description.docx](https://github.com/htmw/TCarver/files/12303998/Project.Description.docx)
 
@@ -38,7 +38,7 @@ Currently, the CheckMySym application is being developed to be able to accuratel
 
 ***
 
-The frontend of CheckMySym is implemented using HTML, CSS, and Javascript. Users should thus be able to view and interact with CheckMySym within all supported browsers. The backend of the CheckMySym is implemented using Python, with Django as its web framework within the Visual Studio Community Environment. And the machine learning algorithm developed for image-based classification has been implemented using the Keras library with TensorFlow as its backend engine.
+The frontend of IveSeenThat is implemented using HTML, CSS, and Javascript. Users should thus be able to view and interact with IveSeenThat within all supported browsers. The backend of the IveSeenThat is implemented using Python, with Django as its web framework within the Visual Studio Code Environment. And the machine learning algorithm developed for image-based classification has been implemented using the Keras library with TensorFlow as its backend engine.
 
 ***
 
