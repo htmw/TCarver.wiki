@@ -38,6 +38,8 @@ Currently, the CheckMySym application is being developed to be able to accuratel
 
 ![VS 2022](https://github.com/htmw/TCarver/assets/98775436/d115576d-c3cc-49d0-8edb-b1dab4b8a929)
 
+![Amazon_Web_Services_Logo](https://github.com/htmw/TCarver/assets/98775436/fba5dc92-279e-4d01-87a1-4cbbd96871ff)
+
 ***
 
 The frontend of CheckMySym is implemented using HTML, CSS, and Javascript. Users should thus be able to view and interact with CheckMySym within all supported browsers. The backend of the CheckMySym is implemented using Python, with Django as its web framework within the Visual Studio Community Environment. And the machine learning algorithm developed for image-based classification has been implemented using the Keras library with TensorFlow as its backend engine.
