@@ -1,5 +1,6 @@
-#  ![CheckmySym](https://github.com/htmw/TCarver/assets/98775436/1c4521ba-3202-4a32-b4e6-60637992c506)
+#  ![IveSeenThat logo](https://github.com/htmw/TCarver/assets/98775436/82f5f5c1-ea42-4a46-bc3c-86e910a8f1b1)
 - Pace University Capstone Project
+
 
 
 ***
