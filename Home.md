@@ -1,11 +1,7 @@
 #  ![IveSeenThat logo](https://github.com/htmw/TCarver/assets/98775436/bc924e2c-dd6f-4316-a3ee-94109821d5e4)
 - Pace University Capstone Project
 
-
-
 ***
-
-
 
 # Project Description
 
@@ -17,9 +13,7 @@ Thus was born this self-diagnosing, symptom-checking application that allows use
 
 Currently, the CheckMySym application is being developed to be able to accurately identify chickenpox (varicella) and Pink eye (conjunctivitis).
 
-[PDF Project Description](https://github.com/htmw/TCarver/files/12017588/Project.Description.pdf) / [Word Doc Project Description](https://github.com/htmw/TCarver/files/12017576/Project.Description.docx)
-
-
+[PDF Project Description](https://github.com/htmw/TCarver/files/12303992/Project.Description.pdf) / [Word Doc Project Description.docx](https://github.com/htmw/TCarver/files/12303998/Project.Description.docx)
 
 ***
 # Curator
