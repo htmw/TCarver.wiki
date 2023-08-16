@@ -59,8 +59,7 @@ The frontend of IveSeenThat is implemented using HTML, CSS, and Javascript. User
 
 ***
 ### Installation Manual
-
-* [PDF Installation Manual](https://github.com/htmw/TCarver/files/12304309/Installation.Manual.pdf) / [Word Doc Installation Manual](https://github.com/htmw/TCarver/files/12304319/Installation.Manual.docx)
+* [PDF Installation Manual](https://github.com/htmw/TCarver/files/12362925/Installation.Manual.pdf) / [Word Doc Installation Manual](https://github.com/htmw/TCarver/files/12362926/Installation.Manual.docx)
 
 ***
 ### User Guide
