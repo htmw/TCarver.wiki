@@ -102,7 +102,7 @@ The frontend of IveSeenThat is implemented using HTML, CSS, and Javascript. User
 ![conceptual Diagram](https://github.com/htmw/TCarver/assets/98775436/c3a291e2-1b81-4675-89a6-e16f470b4aae)
 
 * Sequence Diagram
-![Sequenctial Diagram](https://github.com/htmw/TCarver/assets/98775436/07658f8c-ce19-4abb-90c2-e4d75d69d1ea)
+![Sequence Diagram](https://github.com/htmw/TCarver/assets/98775436/691252f0-aa66-42a5-bec1-58acd547a7bc)
 
 * Class Diagram
 ![Class Diagram](https://github.com/htmw/TCarver/assets/98775436/a7277283-d8b5-43ba-bbc1-abaa3b257088)
