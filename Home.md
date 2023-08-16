@@ -34,7 +34,7 @@ Currently, the IveSeenThat application is being developed to be able to accurate
 
 <img width="390" alt="tensorflow" src="https://github.com/htmw/TCarver/assets/98775436/d6196d3a-011a-406f-bcec-85045b7b193d">
 <img width="268" alt="frontend" src="https://github.com/htmw/TCarver/assets/98775436/230da2d6-82ec-4732-8e8b-d0abd9e070a0">
-<img width="268" alt="VS Code" src="https://github.com/htmw/TCarver/assets/98775436/d115576d-c3cc-49d0-8edb-b1dab4b8a929"> <img width="268" alt="AWS" src="https://github.com/htmw/TCarver/assets/98775436/114b2ebf-75f5-4caf-8576-8f03a54fcd70">
+<img width="268" alt="VS Code" src="https://github.com/htmw/TCarver/assets/98775436/0d5f6cc8-f81b-47b0-b90a-8019199b3f5f"> <img width="268" alt="AWS" src="https://github.com/htmw/TCarver/assets/98775436/626842a9-f07d-4dc3-a93d-3a8099c7a483">
 
 ***
 
