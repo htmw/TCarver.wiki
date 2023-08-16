@@ -62,15 +62,15 @@ The frontend of IveSeenThat is implemented using HTML, CSS, and Javascript. User
 * [PDF Installation Manual](https://github.com/htmw/TCarver/files/12362925/Installation.Manual.pdf) / [Word Doc Installation Manual](https://github.com/htmw/TCarver/files/12362926/Installation.Manual.docx)
 
 ***
-### User Guide
+### API Manual
 
-* [PDF User manual](https://github.com/htmw/TCarver/files/12304523/User.manual.pdf) / [Word Doc User Guide](https://github.com/htmw/TCarver/files/12304536/User.manual.docx)
-
+* [PDF API Manual](https://github.com/htmw/TCarver/files/12362942/API.Documentation.pdf) / [Word Doc API Manual](https://github.com/htmw/TCarver/files/12362937/API.Documentation.docx)
 
 ***
-### API Documentation
 
-[PDF API Doc](https://github.com/htmw/TCarver/files/12304631/API.Documentation.as.Word.pdf) / [Word API Doc](https://github.com/htmw/TCarver/files/12304639/API.Documentation.as.Word.docx)
+### User Manual
+
+* [PDF User manual](https://github.com/htmw/TCarver/files/12362953/User.manual.pdf) / [Word Doc User manual](https://github.com/htmw/TCarver/files/12362954/User.manual.docx)
 
 ***
 
