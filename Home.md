@@ -54,8 +54,8 @@ The frontend of IveSeenThat is implemented using HTML, CSS, and Javascript. User
 * [Sprint 1 PowerPoint presentation](https://github.com/htmw/TCarver/files/12017648/Check.My.Symptom.Sprint.1.presentation.pptx) / [Sprint 1 PDF presentation](https://github.com/htmw/TCarver/files/12017705/Check.My.Symptom.Sprint.1.presentation.pdf)
 * [Sprint 1 YouTube MVP Demo](https://youtu.be/XgjqjGyfQcY) / [Sprint 1 MVP Demo MP4](https://github.com/htmw/TCarver/blob/main/Sprint%201%20MVP%20Demo.mp4)
 
-* Sprint 1 Burndown Chart
-<img width="268" alt="Sprint 1 Burndown Chart" src="https://github.com/htmw/TCarver/assets/98775436/fddc4baa-5fcb-446f-aaca-4277dac503d0">
+* ![Sprint 1 Burndown Chart](https://github.com/htmw/TCarver/assets/98775436/2c5ed2b8-f8fc-4be0-8c8b-dca0daba6caf)
+
 
 ***
 
