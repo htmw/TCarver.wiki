@@ -58,6 +58,24 @@ The frontend of IveSeenThat is implemented using HTML, CSS, and Javascript. User
 
 
 ***
+***
+
+# CS692, Summer 2 2023: Deliverables
+
+***
+
+### Sprint 2
+
+* Sprint 2 YouTube Presentation Video / [Sprint 2 Presentation Video MP4]
+
+
+* Sprint 2 PowerPoint presentation / Sprint 1 PDF presentation
+* Sprint 2 YouTube MVP Demo / Sprint 2 MVP Demo MP4
+
+* ![Sprint 2 Burndown chart](https://github.com/htmw/TCarver/assets/98775436/5d59a115-bea2-4ee8-9253-6870ba76bfd4)
+
+***
+
 
 # Final Artifacts
 
