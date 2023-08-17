@@ -130,7 +130,8 @@ The frontend of IveSeenThat is implemented using HTML, CSS, and Javascript. User
 ***
 
 ## Accecptance Crieria
-* PDF Accecptance Crieria / Excel Doc Accecptance Crieria
+
+* [PDF Acceptance Criteria.pdf](https://github.com/htmw/TCarver/files/12370002/PDF.Acceptance.Criteria.pdf) / [Excel Acceptance Criteria.xlsx](https://github.com/htmw/TCarver/files/12370005/Excel.Acceptance.Criteria.xlsx)
 
 ***
 ## Application Test Cases| H2 header
