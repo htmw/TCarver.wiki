@@ -150,15 +150,12 @@ The frontend of IveSeenThat is implemented using HTML, CSS, and Javascript. User
 
 ***
 
-## User Stories
+## User Stories with acceptance criteria
 
-* [PDF Backlog](https://github.com/htmw/TCarver/files/12373377/PDF.Backlog.pdf) / [Excel Backlog](https://github.com/htmw/TCarver/files/12373379/Excel.Backlog.xlsx)
-
-***
-
-## Acceptance Criteria
-
-* [PDF Acceptance Criteria.pdf](https://github.com/htmw/TCarver/files/12370002/PDF.Acceptance.Criteria.pdf) / [Excel Acceptance Criteria.xlsx](https://github.com/htmw/TCarver/files/12370005/Excel.Acceptance.Criteria.xlsx)
+* 
+[PDF User Stories with Acceptance Criteria](https://github.com/htmw/TCarver/files/12399696/Excel.User.Stories.with.Acceptance.Criteria.pdf) / 
+[User Stories with Acceptance Criteria Excel Doc](https://github.com/htmw/TCarver/files/12399701/Excel.User.Stories.with.Acceptance.Criteria.xlsx)
+![User Stories with Acceptance Criteria](https://github.com/htmw/TCarver/assets/98775436/b499fb86-638d-4428-8a99-878824083385)
 
 ***
 ## Application Test Cases
