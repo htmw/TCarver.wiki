@@ -140,7 +140,10 @@ The frontend of IveSeenThat is implemented using HTML, CSS, and Javascript. User
 ## Product Personas
 
 * [Persona 1.pptx](https://github.com/htmw/TCarver/files/12396412/Persona.1.pptx)
+![Chad Wing Persona 1](https://github.com/htmw/TCarver/assets/98775436/96e10eed-d053-4697-8177-fb5ef0329aa0)
+
 * [Persona 2.pptx](https://github.com/htmw/TCarver/files/12396417/Persona.2.pptx)
+
 * [Persona 3.pptx](https://github.com/htmw/TCarver/files/12396419/Persona.3.pptx)
 
 ***
