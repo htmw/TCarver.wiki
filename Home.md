@@ -107,7 +107,7 @@ The frontend of IveSeenThat is implemented using HTML, CSS, and Javascript. User
 
 ### Technical Paper
 
-* Technical Paper as PDF / Technical paper Word Doc
+* [PDF Tech paper](https://github.com/htmw/TCarver/files/12398076/IveSeenThis.Tech.paper.pdf) / [Tech paper Word Doc](https://github.com/htmw/TCarver/files/12398089/IveSeenThis.Tech.paper.docx)
 
 ***
 
