@@ -143,8 +143,10 @@ The frontend of IveSeenThat is implemented using HTML, CSS, and Javascript. User
 ![Chad Wing Persona 1](https://github.com/htmw/TCarver/assets/98775436/96e10eed-d053-4697-8177-fb5ef0329aa0)
 
 * [Persona 2.pptx](https://github.com/htmw/TCarver/files/12396417/Persona.2.pptx)
+![Denise Carver Persona 2](https://github.com/htmw/TCarver/assets/98775436/96d6a21a-b69e-4aa4-a3b0-f3cd671d163d)
 
 * [Persona 3.pptx](https://github.com/htmw/TCarver/files/12396419/Persona.3.pptx)
+![Trason Carver Persona 3](https://github.com/htmw/TCarver/assets/98775436/a73fe868-a4e1-408c-af6a-6c9aa9eaeacd)
 
 ***
 
