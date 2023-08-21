@@ -67,9 +67,8 @@ The frontend of IveSeenThat is implemented using HTML, CSS, and Javascript. User
 ### Sprint 2
 
 * Sprint 2 YouTube Presentation Video / [Sprint 2 Presentation Video MP4]
-
-
 * Sprint 2 PowerPoint presentation / Sprint 1 PDF presentation
+[Sprint 2 presentation in PPT](https://github.com/htmw/TCarver/files/12401182/IveSeenThat.Sprint.2.presentation.pptx) / [PDF Sprint 2 presentation](https://github.com/htmw/TCarver/files/12401183/IveSeenThat.Sprint.2.presentation.pdf)
 * Sprint 2 YouTube MVP Demo / Sprint 2 MVP Demo MP4
 
 * ![Sprint 2 Burndown chart](https://github.com/htmw/TCarver/assets/98775436/5d59a115-bea2-4ee8-9253-6870ba76bfd4)
