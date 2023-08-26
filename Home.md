@@ -77,6 +77,7 @@ The frontend of IveSeenThat is implemented using HTML, CSS, and Javascript. User
 ## Final MVP Demo
 * [Youtube MVP Demo Video](https://youtu.be/V7tFu7guA8k) / [MVP Demo Video MP4 file](https://github.com/htmw/TCarver/files/12412806/Final.MVP.Demo.zip)
 
+
 ***
 ## Application Manuals
 
